@@ -726,4 +726,4 @@ QuestGearCrafts = {
   [22763]={p="",r=0,m={{n="魔化瑟银锭",c=8},{n="血藤",c=1},{n="生命精华",c=2}}},
   [22764]={p="",r=0,m={{n="魔化瑟银锭",c=6},{n="生命精华",c=2}}},
 }
-QuestGearCraftsMeta = {v="qgc-cmangos-1",count=722,built="2026-12-22 09:38:58"}
+QuestGearCraftsMeta = {v="qgc-cmangos-1",count=722,built="2026-12-23 09:17:02"}
